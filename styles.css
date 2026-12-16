@@ -210,6 +210,10 @@ a {
   height: auto;
   border-radius: 320px 320px 26px 26px; /* арка: скруглённый верх */
   box-shadow: var(--shadow);
+  /* без реакции на курсор: иначе Яндекс Браузер при наведении на картинку
+     показывает в её левом нижнем углу тёмную панель нейроинструментов —
+     ровно под стикером */
+  pointer-events: none;
 }
 
 .sticker {
@@ -227,6 +231,7 @@ a {
   border-radius: 16px;
   box-shadow: var(--shadow);
   transform: rotate(-4deg);
+  z-index: 2;
   -webkit-tap-highlight-color: transparent;
   -webkit-touch-callout: none;
   -webkit-user-select: none;
