@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Студия «Форма» — индивидуальные занятия по керамике</title>
+  <meta name="description" content="Индивидуальные занятия по керамике: лепка руками — 1 800 ₽, гончарный круг — 2 400 ₽. Время согласуем после обращения.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#formats">К выбору формата</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top">Форма<span aria-hidden="true">.</span></a>
+      <nav class="nav" aria-label="Разделы страницы">
+        <a href="#formats">Форматы</a>
+        <a href="#steps">Как проходит</a>
+        <a href="#works">Работы</a>
+        <a href="#request">Заявка</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Керамика · индивидуально · студия «Форма»</p>
+          <h1 class="hero__title">Сделайте форму <span class="accent">своими руками</span></h1>
+          <p class="hero__lead">
+            Индивидуальные занятия по керамике для тех, кто пробует впервые.
+            Лепка руками — 1 800&nbsp;₽, гончарный круг — 2 400&nbsp;₽.
+            Время согласуем после обращения.
+          </p>
+          <a class="btn btn--primary hero__cta" href="#formats">
+            Выбрать формат <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <figure class="hero__figure">
+          <img class="hero__img" src="photos/clay-hero.jpg" alt="Руки формуют чашу из сырой глины на деревянном столе" width="1200" height="800">
+          <figcaption class="sticker">Время согласуем<br>после заявки</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Строка фактов -->
+    <ul class="facts">
+      <li class="fact"><span class="fact__mark" aria-hidden="true">✦</span> Занятие индивидуальное</li>
+      <li class="fact"><span class="fact__mark" aria-hidden="true">✦</span> Два формата на выбор</li>
+      <li class="fact"><span class="fact__mark" aria-hidden="true">✦</span> 1 800 ₽ и 2 400 ₽</li>
+      <li class="fact"><span class="fact__mark" aria-hidden="true">✦</span> Время — после заявки</li>
+    </ul>
+
+    <!-- Два формата -->
+    <section class="section formats" id="formats" aria-labelledby="formats-title">
+      <div class="container">
+        <p class="eyebrow">Форматы</p>
+        <h2 class="section__title" id="formats-title">Два формата — <span class="accent">выберите один</span></h2>
+        <p class="section__lead">
+          Одно занятие — один формат. Сравните два варианта рядом и выберите тот,
+          что ближе: оба занятия индивидуальные, разница — в том, как вы работаете с глиной.
+        </p>
+
+        <fieldset class="picker">
+          <legend class="visually-hidden">Формат занятия (обязательно)</legend>
+
+          <div class="picker__grid">
+            <!-- Лепка руками: имя и цена приходят из data-атрибутов — единственного источника -->
+            <label class="format-card" data-format="hand" data-name="Лепка руками" data-price="1800">
+              <input class="format-card__input" type="radio" name="format" value="hand" aria-describedby="format-error">
+              <span class="format-card__inner">
+                <span class="format-card__media">
+                  <img src="photos/clay-hand.jpg" alt="Мастер лепит чашу руками" width="1200" height="800" loading="lazy">
+                </span>
+                <span class="format-card__body">
+                  <span class="format-card__head">
+                    <span class="format-card__name">Лепка руками</span>
+                    <span class="format-card__price">1 800 ₽</span>
+                  </span>
+                  <span class="format-card__desc">
+                    Формуете изделие руками: ладони, пальцы, простые инструменты.
+                    Спокойный старт для новичка, ничего вращать не надо.
+                  </span>
+                  <span class="format-card__check" aria-hidden="true">✓ Выбрано</span>
+                </span>
+              </span>
+            </label>
+
+            <!-- Гончарный круг -->
+            <label class="format-card" data-format="wheel" data-name="Гончарный круг" data-price="2400">
+              <input class="format-card__input" type="radio" name="format" value="wheel" aria-describedby="format-error">
+              <span class="format-card__inner">
+                <span class="format-card__media">
+                  <img src="photos/clay-wheel.jpg" alt="Студия керамики: готовые работы и гончарный круг на фоне" width="1200" height="800" loading="lazy">
+                </span>
+                <span class="format-card__body">
+                  <span class="format-card__head">
+                    <span class="format-card__name">Гончарный круг</span>
+                    <span class="format-card__price">2 400 ₽</span>
+                  </span>
+                  <span class="format-card__desc">
+                    Формуете изделие на вращающемся круге. Другое ощущение:
+                    глина крутится, а форма рождается симметрией. Чуть сложнее освоить.
+                  </span>
+                  <span class="format-card__check" aria-hidden="true">✓ Выбрано</span>
+                </span>
+              </span>
+            </label>
+          </div>
+
+          <p class="field-error picker__error" id="format-error" hidden>Сначала выберите формат</p>
+
+          <p class="picker__current">
+            <span class="picker__current-label">Ваш выбор:</span>
+            <strong class="picker__current-value" id="picker-current-value" aria-live="polite">Формат не выбран</strong>
+          </p>
+          <p class="picker__note">Оба формата — индивидуальное занятие. Время согласуем после обращения.</p>
+        </fieldset>
+      </div>
+    </section>
+
+    <!-- Как проходит -->
+    <section class="section steps" id="steps" aria-labelledby="steps-title">
+      <div class="container">
+        <p class="eyebrow">Как проходит</p>
+        <h2 class="section__title" id="steps-title">Четыре шага <span class="accent">до готовой работы</span></h2>
+        <ol class="steps__list">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">1</span>
+            <h3 class="step__title">Оставляете заявку</h3>
+            <p>Выбираете формат и пишете имя с контактом — это займёт минуту.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">2</span>
+            <h3 class="step__title">Согласуем время</h3>
+            <p>Мы отвечаем на ваш контакт и предлагаем удобный слот. Время всегда после обращения.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">3</span>
+            <h3 class="step__title">Приходите и работаете</h3>
+            <p>Индивидуальное занятие: вы работаете в своём темпе, мастер подсказывает на каждом шаге.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">4</span>
+            <h3 class="step__title">Забираете работу</h3>
+            <p>Изделие уходит на обжиг — о готовности и заборе сообщим в ответе на заявку.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Работы и студия -->
+    <section class="section works" id="works" aria-labelledby="works-title">
+      <div class="container">
+        <p class="eyebrow">Работы и студия</p>
+        <h2 class="section__title" id="works-title">Что остаётся <span class="accent">после занятия</span></h2>
+        <div class="works__grid">
+          <figure class="works__item">
+            <img src="photos/clay-result.jpg" alt="Готовые работы из глины: миска, кружка и ваза на столе" width="1200" height="800" loading="lazy">
+            <figcaption>Работы из глины: каждая — своя форма</figcaption>
+          </figure>
+          <figure class="works__item">
+            <img src="photos/clay-workshop.jpg" alt="Интерьер керамической студии: полки с посудой и рабочий стол у окна" width="1200" height="800" loading="lazy">
+            <figcaption>Студия: светло, тепло и по-домашнему</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Заявка -->
+    <section class="section request" id="request" aria-labelledby="request-title">
+      <div class="container request__inner">
+        <div class="request__intro">
+          <p class="eyebrow">Заявка</p>
+          <h2 class="section__title" id="request-title">Оставьте заявку — <span class="accent">предложим время</span></h2>
+          <p class="section__lead">
+            Время согласуется после обращения: мы ответим на указанный контакт
+            и предложим удобный слот. Ничего оплачивать заранее не нужно.
+          </p>
+        </div>
+
+        <!-- data-netlify: на опубликованном сайте форма уходит в Netlify Forms,
+             оттуда уведомление с заявкой приходит на почту владельца.
+             data-endpoint пуст = отправка на текущую страницу (стандарт Netlify);
+             локально (file:// и localhost) отправка не выполняется. -->
+        <form class="form" id="request-form" name="zayavka" method="POST"
+              data-netlify="true" netlify-honeypot="bot-field" data-endpoint="https://api.web3forms.com/submit" data-access-key="" novalidate>
+          <input type="hidden" name="form-name" value="zayavka">
+          <p class="visually-hidden" aria-hidden="true">
+            <label>Не заполняйте это поле
+              <input name="bot-field" type="text" tabindex="-1" autocomplete="off">
+            </label>
+          </p>
+          <p class="choice">
+            <span class="choice__label">Ваш выбор</span>
+            <strong class="choice__value" id="form-choice-value">Формат не выбран</strong>
+            <a class="choice__link" href="#formats">Поменять</a>
+          </p>
+          <!-- Значения формата и цены попадают сюда из data-атрибутов карточек -->
+          <input type="hidden" name="format" id="field-format" value="">
+          <input type="hidden" name="price" id="field-price" value="">
+
+          <div class="form__row">
+            <div class="field">
+              <label class="field__label" for="name">Имя <span class="field__req" aria-hidden="true">*</span></label>
+              <input class="field__input" id="name" name="name" type="text" autocomplete="name"
+                     aria-required="true" aria-describedby="name-error">
+              <p class="field-error" id="name-error" hidden>Укажите имя</p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="contact">Телефон или email <span class="field__req" aria-hidden="true">*</span></label>
+              <input class="field__input" id="contact" name="contact" type="text" inputmode="email"
+                     autocomplete="email" aria-required="true" aria-describedby="contact-error">
+              <p class="field-error" id="contact-error" hidden>Укажите телефон или почту</p>
+            </div>
+          </div>
+
+          <button class="btn btn--primary form__submit" type="submit">Отправить заявку</button>
+          <p class="form__status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="logo logo--light" href="#top">Форма<span aria-hidden="true">.</span></a>
+      <p class="footer__note">Индивидуальные занятия по керамике. Время согласуем после обращения.</p>
+      <p class="footer__copy">© 2026 Студия «Форма»</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
