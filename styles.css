@@ -227,6 +227,10 @@ a {
   border-radius: 16px;
   box-shadow: var(--shadow);
   transform: rotate(-4deg);
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 /* ---------- Кнопка ---------- */
